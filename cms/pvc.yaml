@@ -1,0 +1,25 @@
+    apiVersion: v1
+    kind: List
+    items:
+    - apiVersion: v1
+      kind: PersistentVolumeClaim
+      metadata:
+        name: wp-pvfclaim
+      spec:
+        accessModes:
+          - ReadWriteMany
+        storageClassName: standard
+        resources:
+          requests:
+            storage: 1Gi
+    - apiVersion: v1
+      kind: PersistentVolumeClaim
+      metadata:
+        name: mysql-pvfclaim
+      spec:
+        accessModes:
+          - ReadWriteMany
+        storageClassName: standard
+        resources:
+          requests:
+            storage: 1Gi

@@ -1,0 +1,7 @@
+config:
+  clients:
+    - url: http://lokinstance-gateway/loki/api/v1/push
+serviceAccount:
+  create: true
+extraArgs:
+  - -client.external-labels=cluster=mobservatory
